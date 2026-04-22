@@ -39,12 +39,7 @@ const About = () => {
       <motion.p
         variants={fadeIn('', '', 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
-      >
-        I'm a skilled web developer with experience in TypeScript and
-        JavaScript, and expertise in frameworks like React, Node.js, vue.js and
-        Next.js. I'm a quick learner and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+      >Software engineering enthusiast with hands-on experience in AI, computer vision, and full-stack development using Python, Django, and React. Skilled in building scalable, real-world solutions, from AI-driven applications to intelligent automation systems. A quick learner with strong problem-solving abilities, I collaborate effectively to deliver efficient, user-focused products that create real impact
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>

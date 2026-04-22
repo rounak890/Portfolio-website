@@ -15,11 +15,11 @@ const Hero = () => {
 
         <div>
           <h1 className={`${styles.heroHeadText} text-white`}>
-            Hi, I'm <span className='text-[#915eff]'>Zeeshan</span>
+            Hi, I'm <span className='text-[#915eff]'>Rounak Gera</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            Full stack web developer <br className='sm:block hidden' />
-            and UI/UX designer
+            AI developer <br className='sm:block hidden' />
+            and Software Development Enthusiast
           </p>
         </div>
       </div>

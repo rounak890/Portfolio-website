@@ -23,8 +23,8 @@ const Navbar = () => {
         >
 <div className="flex items-center">
   <p className='text-white text-[18px] font-bold cursor-pointer flex'>
-    Zeeshan &nbsp;
-    <span className='sm:block hidden'>| MERN Developer</span>
+    Rounak Gera &nbsp;
+    <span className='sm:block hidden'>| AI Engineer</span>
   </p>
 </div>
         </Link>
